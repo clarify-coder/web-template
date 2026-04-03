@@ -1,0 +1,30 @@
+{
+  "extends": ["stylelint-config-standard", "stylelint-config-standard-scss"],
+  "plugins": ["stylelint-order"],
+  "rules": {
+    "no-descending-specificity": null,
+
+    "order/properties-order": [
+      {
+        "groupName": "Positioning",
+        "properties": ["position", "top", "right", "bottom", "left", "z-index"]
+      },
+      {
+        "groupName": "Layout",
+        "properties": ["display", "flex", "flex-direction", "justify-content", "align-items", "gap"]
+      },
+      {
+        "groupName": "Box Model",
+        "properties": ["width", "height", "margin", "padding"]
+      },
+      {
+        "groupName": "Visual",
+        "properties": ["background", "background-color", "border", "border-radius", "box-shadow"]
+      },
+      {
+        "groupName": "Typography",
+        "properties": ["color", "font", "font-size", "font-weight", "line-height", "text-align"]
+      }
+    ]
+  }
+}
